@@ -1,8 +1,8 @@
 {
-  "brand": "Speak English ",
-  "nav_home": "Home",
-  "nav_about": "About",
-  "nav_assign": "Today’s Assignment",
+  "brand": "Speak English text",
+  "nav_home": "Hometext",
+  "nav_about": "About text",
+  "nav_assign": "Today’s Assignment text",
   "nav_turnin": "Assignment Turn-In",
   "nav_register": "Registration",
   "nav_courses": "Courses",
